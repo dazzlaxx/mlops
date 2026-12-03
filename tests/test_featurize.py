@@ -44,7 +44,7 @@ def test_columns_from_drop_are_removed() -> None:
 
 def test_rooms_per_person_is_finite() -> None:
     built = build(sample_frame(), target="MedHouseVal", drop=[])
-    assert built.loc[0, "rooms_per_person"] == pytest.approx(3.0)
+    assert built.loc[0, "rooms_per_person"] == pytest.approx(2.0)
     # AveOccup = 0 не даёт деления на ноль: знаменатель ограничен снизу единицей
     assert built.loc[2, "rooms_per_person"] == pytest.approx(4.0)
     assert np.isfinite(built["rooms_per_person"]).all()

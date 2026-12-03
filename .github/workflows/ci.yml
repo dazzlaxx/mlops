@@ -19,6 +19,7 @@ jobs:
       - uses: astral-sh/setup-uv@v10.0.1
         with:
           enable-cache: true
+          python-version: "3.12"
 
       - name: Окружение строго из uv.lock
         run: uv sync --locked
@@ -44,6 +45,7 @@ jobs:
       - uses: astral-sh/setup-uv@v10.0.1
         with:
           enable-cache: true
+          python-version: "3.12"
 
       - run: uv sync --locked
 

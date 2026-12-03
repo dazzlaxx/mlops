@@ -6,10 +6,11 @@ repos:
         args: ["--maxkb=1024"]
       - id: check-yaml
       - id: end-of-file-fixer
+        exclude: ^reports/metrics\.json$
       - id: trailing-whitespace
       - id: detect-private-key
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.8
+    rev: v0.17.1
     hooks:
       - id: ruff-check
         args: [--fix]

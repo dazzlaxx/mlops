@@ -4,3 +4,6 @@ __pycache__/
 .dvc/tmp/
 .dvc/cache/
 data/external/
+data/stream/
+reports/predictions.csv
+reports/predictions_registry.csv
